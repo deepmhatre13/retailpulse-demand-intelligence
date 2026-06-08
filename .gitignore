@@ -1,0 +1,10 @@
+.ipynb_checkpoints/
+__pycache__/
+
+calendar.csv
+sell_prices.csv
+sales_train_validation.csv
+sales_train_evaluation.csv
+processed_sales.csv
+
+*.pyc
